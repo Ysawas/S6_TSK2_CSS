@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>يمازون </title>
+
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- ملف التنسيقات -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">متجري</h1>
+      <nav class="nav">
+        <a href="#">الرئيسية</a>
+        <a href="#">المنتجات</a>
+        <a href="#">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- المحتوى -->
+  <main class="container">
+    <section class="cards-wrap">
+
+      <!-- بطاقة 1 -->
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="حذاء رياضي" />
+        </div>
+        <div class="card-body">
+          <h3>منتج 1</h3>
+          <p class="price">السعر: 100 جنيه</p>
+          <a class="btn" href="#">اشترِ الآن</a>
+        </div>
+      </article>
+
+      <!-- بطاقة 2 -->
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="حذاء رياضي" />
+        </div>
+        <div class="card-body">
+          <h3>منتج 2</h3>
+          <p class="price">السعر: 150 جنيه</p>
+          <a class="btn" href="#">اشترِ الآن</a>
+        </div>
+      </article>
+
+      <!-- بطاقة 3 -->
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" alt="حذاء رياضي" />
+        </div>
+        <div class="card-body">
+          <h3>منتج 3</h3>
+          <p class="price">السعر: 200 جنيه</p>
+          <a class="btn" href="#">اشترِ الآن</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <p>جميع الحقوق محفوظة © <span id="year"></span></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
